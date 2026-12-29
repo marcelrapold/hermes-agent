@@ -1,0 +1,12 @@
+{
+  "schema": "policy-example/v1",
+  "mode": "simulation-only",
+  "default": "deny",
+  "allowed": [
+    {
+      "effect": "inspect",
+      "target": "fixture:public"
+    }
+  ],
+  "on_unknown": "deny"
+}

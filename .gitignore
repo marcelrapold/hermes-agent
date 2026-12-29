@@ -9,3 +9,14 @@
 !docs/adr-0001.md
 !docs/rfc/
 !docs/rfc/agent-harness-blueprint.md
+!contracts/
+!contracts/standard/
+!contracts/standard/README.md
+!contracts/standard/evaluation.md
+!contracts/standard/SOUL.md
+!contracts/standard/contract.json
+!contracts/standard/cases.json
+!contracts/standard/present.py
+!contracts/standard/test_contract.py
+!contracts/standard/examples.md
+!contracts/standard/policy.example.json

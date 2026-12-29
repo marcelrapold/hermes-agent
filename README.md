@@ -31,3 +31,11 @@ transcripts, restore checks, digest and revision checks, guest drift and
 strict IdP configuration comparison. It cannot establish that Authelia
 enforces the policy, that a real image boots, or that a VM can be recovered.
 No hosted workflows are included.
+
+## Portable agent behaviour
+
+The [standard contract candidate](contracts/standard/README.md) adds an
+opt-in [SOUL.md](contracts/standard/SOUL.md), a synthetic policy fixture,
+offline rendering checks and a [paired evaluation plan](contracts/standard/evaluation.md).
+It does not change VM provisioning or activate a profile. Run
+`python3 -IB contracts/standard/test_contract.py -v` from the repository root.

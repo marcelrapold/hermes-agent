@@ -1,0 +1,11 @@
+{
+  "schema": "agent-contract/v1",
+  "version": "1.0.0-rc.1",
+  "source": "SOUL.md",
+  "default_variant": "short",
+  "sha256": {
+    "SOUL.md": "28d393010599fb3a32168a977788ea9886ee417ee8acbae8333b1a93f1f2b15b",
+    "examples.md": "da043df51f9060b1304855bf7258a91692c6996ac27e26672e36bd375f4bf575",
+    "policy.example.json": "cf197bd912c245cca85b97ec0e02efb3f56cde75dd21811e525471a3cef0b8cc"
+  }
+}
