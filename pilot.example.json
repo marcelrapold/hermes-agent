@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "template": 9000,
+  "template_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "vmid": 9501,
+  "bridge": "vmbr42",
+  "storage": "pilot-zfs",
+  "backup_storage": "pilot-backups",
+  "image": "registry.example.org/pilot/hermes@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "issuer": "https://id.example.org",
+  "origin": "https://pilot.example.org",
+  "client": "pilot-native",
+  "operator": "pilot-owner"
+}
